@@ -1973,6 +1973,11 @@ public class Game extends AppCompatActivity implements SurfaceHolder.Callback,
                         }
                         break;
 
+                    // Toggle performance overlay
+                    case KeyEvent.KEYCODE_S:
+                        toggleHUD();
+                        break;
+
                     default:
                         break;
                 }
@@ -1990,6 +1995,7 @@ public class Game extends AppCompatActivity implements SurfaceHolder.Callback,
                 case KeyEvent.KEYCODE_Z:
                 case KeyEvent.KEYCODE_Q:
                 case KeyEvent.KEYCODE_C:
+                case KeyEvent.KEYCODE_S:
                     // Remember that a special key combo was activated, so we can consume all key
                     // events until the modifiers come up
                     specialKeyCode = androidKeyCode;
